@@ -1,6 +1,6 @@
-# Guardião — aplicativo
+# Guardian — aplicativo
 
-Um só app para Android e Windows. Veja o [README principal](../../README.md) e [docs/CONFIGURAR-FIREBASE.md](../../docs/CONFIGURAR-FIREBASE.md).
+Um só app, com foco no Android (há uma base para Windows, não distribuída). Veja o [README principal](../../README.md) e [docs/CONFIGURAR-FIREBASE.md](../../docs/CONFIGURAR-FIREBASE.md).
 
 - `lib/role/`: escolha da função do aparelho (responsável ou filho) e onde ela é guardada.
 - `lib/parent/`: lado do responsável (login, aparelhos, regras, resumo de uso, vincular aparelhos lendo o QR).

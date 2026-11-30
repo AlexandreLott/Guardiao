@@ -2,7 +2,7 @@
 
 ## Visão geral
 
-O Guardian (Guardião, no código) é um único aplicativo (`apps/guardiao`). A função do aparelho (responsável ou filho) é escolhida no primeiro acesso e armazenada localmente; as demais telas variam conforme essa escolha.
+O Guardian (`guardiao`, no código) é um único aplicativo (`apps/guardiao`). A função do aparelho (responsável ou filho) é escolhida no primeiro acesso e armazenada localmente; as demais telas variam conforme essa escolha.
 
 ```
  Aparelho do filho (Android/Windows)        Firebase                         Aparelho do responsável (Android/Windows)
@@ -74,7 +74,7 @@ As regras (`rules/*`) chegam ao aparelho do filho pelo Firestore e são **copiad
 
 **Windows**
 - `WindowsUsageMonitor` olha a cada 2 s qual programa está na frente (`GetForegroundWindow` por FFI), soma o tempo por `.exe` e **não conta** quando o teclado e o mouse estão parados há mais de 2 minutos. O total do dia é guardado em disco e zera na virada do dia.
-- Ao estourar o limite (ou se o programa está bloqueado), encerra o processo com `taskkill` (apenas nomes simples de `.exe`; nunca o próprio Guardião).
+- Ao estourar o limite (ou se o programa está bloqueado), encerra o processo com `taskkill` (apenas nomes simples de `.exe`; nunca o próprio Guardian).
 
 **Envio ao responsável**: a cada 30 s, enquanto o app do filho está aberto, os minutos de hoje por app vão para `usage/{dia}_{app}` (só o que mudou). O responsável vê o total de hoje, a média e as barras dos últimos 7 dias e o uso de cada app.
 
@@ -112,7 +112,7 @@ Os testes automáticos utilizam simulações (sem câmera nem Android físico). 
 2. No filho, o QR é exibido. No responsável, acessar *Adicionar aparelho → Escanear QR* (conceder a câmera), apontar para o QR e tocar em *Vincular*. Verificar que o aparelho do filho avança automaticamente. Repetir com um segundo aparelho de filho (por exemplo, o notebook) para validar o vínculo múltiplo.
 3. No filho, conceder *acesso ao uso* e *sobreposição a outros aplicativos*.
 4. No responsável, definir limite de 1 minuto para um jogo instalado. Abrir o jogo no filho: após 1 minuto de uso, a tela de bloqueio deve aparecer e o aparelho deve retornar ao início.
-5. Com o Guardião aberto no filho, o responsável deve visualizar o uso do dia em até 30 s.
+5. Com o Guardian aberto no filho, o responsável deve visualizar o uso do dia em até 30 s.
 6. No filho, tocar em *Ativar proteção contra desinstalação*. No responsável, permitir as notificações. Em seguida, no filho, retirar o *acesso ao uso* (Configurações do Android): em até cerca de 30 minutos, o responsável deve receber a notificação e ver o aviso na tela do aparelho. Repetir desativando o administrador do dispositivo e, por fim, desinstalando o aplicativo (o aparelho passa a “sem comunicação” após 45 minutos).
 
 ## Decisões e limites conhecidos

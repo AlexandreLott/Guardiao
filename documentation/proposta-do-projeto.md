@@ -1,163 +1,128 @@
 # Proposta do Projeto
 
-> Rascunho vivo: revisem, ajustem o que quiserem e transcrevam para a ficha oficial (Anexo 4) com nomes, RA e as decisões finais do grupo.
-
-{% hint style="warning" %}
-**Proposta reescrita em 30/09/2026.** O tema original (bloqueio de bets) ficou obsoleto com a proibição federal das apostas online (item 3). Esta versão troca o tema para **controle parental de jogos eletrônicos**, mantendo a mesma estrutura de 16 itens. O grupo ainda precisa validar coletivamente se topa seguir com o novo tema (ver "Próximos passos" no final).
+{% hint style="info" %}
+Versão pública, atualizada em 30/11/2026. A proposta nasceu como um bloqueador de apostas e foi reescrita em 30/09/2026 (o tema original ficou obsoleto com a proibição federal das apostas online). Hoje o produto se chama **Guardian** e é um **controle parental universal**: vale para qualquer aplicativo do celular, não apenas para jogos.
 {% endhint %}
 
 ## 1. Nome do projeto
 
-**Nome (proposto, a confirmar com o grupo):** Guardião Gamer — Controle Parental para Jogos
+**Guardian — controle parental universal**
 
-**Frase curta:** Ferramenta que ajuda pais e responsáveis a definir e aplicar limites de tempo de tela para jogos eletrônicos no computador e no celular dos filhos, com relatório de uso e um painel de acompanhamento.
+**Frase curta:** aplicativo que transforma o tempo de tela em um combinado da família: o responsável define limites e rotinas para qualquer aplicativo do celular do filho, e a criança acompanha quanto ainda pode usar e ganha tempo extra cumprindo missões.
 
-## 2. Integrantes do grupo
+## 2. Equipe
 
-* Alexandre Lott de Alcântara Bizarria - 326116123 - alexandre.lott10@gmail.com
-* Christian Lorran da Silva Batista - 32622936 - Christianlorransen@gmail.com
-* Lucas Pires Franco - 32628258 - lucasfranco21112007@gmail.com
-* Luiz Philipe Alves dos Santos - 326212120 - luizphilipecontato@gmail.com
-* Rafael Felipe de Paula - 326213249 - rafaeldepaula663@gmail.com.br
-* Victor Gabriel Dutra de Abreu - 32624533 - victorestudante922@gmail.com
+Projeto A3 da unidade curricular Exploração Digital e Fundamentos Tecnológicos, desenvolvido por um grupo de estudantes. Os nomes e dados pessoais dos integrantes não constam nesta versão pública, porque o repositório e este site são abertos.
 
 ## 3. Problema ou oportunidade identificada
 
-**Problema:** o uso excessivo/problemático de jogos eletrônicos por crianças e adolescentes brasileiros é comum e, segundo pesquisa, maior do que a média internacional — e os pais têm poucas ferramentas práticas para aplicar limites de forma consistente entre jogos e dispositivos diferentes.
+**Problema:** crianças e adolescentes brasileiros passam muito tempo em jogos, redes sociais e vídeos, e os responsáveis têm poucas ferramentas práticas para aplicar limites de forma consistente entre aplicativos e aparelhos diferentes, sem transformar isso em briga.
 
 **Dados que sustentam o problema:**
 
-* Estudo da USP (programa #Tamojunto 2.0, com mais de 7 mil estudantes de escolas públicas de SP e CE) encontrou que **85,85% dos adolescentes brasileiros jogam videogame**, e **28,17% preenchem os critérios de Transtorno do Jogo pela Internet (Internet Gaming Disorder)** — proporção maior que a média internacional. ([fonte](https://jornal.usp.br/ciencias/uso-problematico-de-video-games-entre-jovens-do-brasil-e-maior-que-a-media-de-outros-paises/))
-* O perfil de maior risco: meninos, usuários de álcool/tabaco, envolvidos em bullying (vítimas ou autores) e com sintomas de hiperatividade/problemas de conduta.
-* O próprio governo já reconhece a necessidade de mais controle nesse tema: a **Lei 15.211/2025 ("ECA Digital"/"Lei Felca")**, em vigor desde 17/03/2026, passou a exigir das plataformas verificação de idade mais rígida e ferramentas de controle parental — a ponto de jogos como League of Legends e Valorant terem mudado classificação indicativa e passado a exigir autorização de responsável para menores de 18 anos. ([fonte](https://www.cnnbrasil.com.br/tecnologia/lei-felca-proibe-lol-e-outros-jogos-para-menores-no-brasil-entenda/))
+* Estudo da USP (programa #Tamojunto 2.0, com mais de 7 mil estudantes de escolas públicas de SP e CE) encontrou que **85,85% dos adolescentes brasileiros jogam videogame** e que **28,17% preenchem os critérios de Transtorno do Jogo pela Internet**, proporção maior que a média internacional. ([fonte](https://jornal.usp.br/ciencias/uso-problematico-de-video-games-entre-jovens-do-brasil-e-maior-que-a-media-de-outros-paises/))
+* A **Lei 15.211/2025 ("ECA Digital"/"Lei Felca")**, em vigor desde 17/03/2026, passou a exigir das plataformas verificação de idade mais rígida e ferramentas de controle parental. ([fonte](https://www.cnnbrasil.com.br/tecnologia/lei-felca-proibe-lol-e-outros-jogos-para-menores-no-brasil-entenda/))
 
-**Por que ainda existe espaço para este projeto:** o controle parental exigido pela Lei Felca é implementado **por cada plataforma/publisher separadamente** (ex.: só vale para os jogos da Riot, através do portal da própria Riot). Um responsável com filhos jogando em vários jogos diferentes (Roblox, Free Fire, Minecraft, Fortnite...) precisaria configurar cada um separadamente, se é que o jogo oferece essa opção. Não existe uma ferramenta única, no nível do dispositivo, que junte o controle de tempo de vários jogos/apps ao mesmo tempo — esse é o espaço que a proposta ocupa.
+**Por que ainda existe espaço para este projeto:** o controle exigido pela lei é implementado **por cada plataforma separadamente** (cada jogo, cada rede social, cada loja). Um responsável com um filho que usa vários aplicativos precisaria configurar cada um, se o aplicativo oferecer essa opção. Falta uma ferramenta única, no nível do aparelho, que junte o controle de tempo de todos os aplicativos. É esse o espaço do Guardian.
 
 ## 4. Área de aplicação
 
-Educação e Saúde (bem-estar infantojuvenil), com relação direta à Proteção de Crianças e Adolescentes no ambiente digital (ECA Digital) — a solução se posiciona como **complementar** ao controle parental que cada plataforma já é obrigada a oferecer, unificando-o num só lugar.
+Educação e saúde (bem-estar infantojuvenil), com relação direta com a proteção de crianças e adolescentes no ambiente digital (ECA Digital). A solução é **complementar** ao controle que cada plataforma já oferece: reúne tudo em um só lugar.
 
 ## 5. Público-alvo e usuários
 
-* **Público-alvo:** famílias com crianças e adolescentes (6 a 17 anos) que jogam em computador e/ou celular.
-* **Usuário principal:** o pai/mãe/responsável, que instala o app no dispositivo da criança e configura os limites.
-* **Usuário secundário:** a própria criança/adolescente, que usa o dispositivo já com as regras aplicadas, com uma tela simples mostrando quanto tempo ainda tem disponível.
+* **Público-alvo:** famílias com crianças e adolescentes (6 a 17 anos) que usam celular Android.
+* **Usuário principal:** o pai, a mãe ou o responsável, que define as regras.
+* **Usuário secundário:** a criança ou o adolescente, que vê quanto tempo ainda tem e pede tempo extra.
 
-**Cuidados de acessibilidade:** linguagem simples tanto para o painel dos pais quanto para a tela da criança (sem tom punitivo/de vigilância), bom contraste, funcionar bem em celulares de entrada e computadores mais antigos.
+**Acessibilidade:** linguagem simples nos dois lados, sem tom punitivo ou de vigilância, bom contraste e funcionamento em celulares de entrada.
 
 ## 6. Descrição da solução
 
-**Antes:** o responsável instala o app no dispositivo do filho, cadastra os jogos/apps a monitorar e define um limite diário de tempo (total e/ou por jogo específico).
+**Antes:** o responsável cria a conta, instala o app no celular do filho e vincula os dois aparelhos lendo um QR. O app do filho envia a lista de aplicativos instalados.
 
-**Durante:** ao atingir o limite, o jogo é bloqueado com uma tela de aviso mostrando quanto tempo foi usado e quando o acesso libera de novo (ex.: no dia seguinte).
+**Durante:** o responsável define, para cada aplicativo, um limite diário ou um bloqueio, e pode criar rotinas (hora de dormir, hora de estudar) e um bloqueio geral do aparelho. Quando o limite chega, uma tela de bloqueio cobre o aplicativo mostrando o que fazer: a criança pode pedir crédito de tempo extra por uma missão combinada.
 
-**Depois:** o responsável acompanha, num painel protegido por PIN, quanto tempo foi jogado por dia e por jogo na semana, e pode ajustar os limites quando quiser.
+**Depois:** o responsável acompanha o relatório do dia e da semana, por aplicativo, aprova ou recusa os créditos pedidos e ajusta as regras quando quiser.
 
 ## 7. Principais funcionalidades
 
-**Essenciais (priorizadas para a demonstração de segunda-feira):**
+**Já implementadas e funcionando no Android:**
 
-* Limite de tempo diário por jogo/app;
-* Tela de bloqueio ao esgotar o tempo do dia;
-* Painel do responsável protegido por PIN (nesta versão, no mesmo dispositivo);
-* Relatório de uso (tempo jogado por dia/jogo ao longo da semana).
+* Vínculo dos aparelhos por QR gerado no celular do filho (ou código de 8 caracteres);
+* Lista dos aplicativos instalados, com o ícone de cada um;
+* Limite diário por aplicativo ou bloqueio total, valendo para **qualquer aplicativo**;
+* Rotinas com dias da semana e bloqueio geral do aparelho;
+* Medição real do tempo de uso e tela de bloqueio, que funcionam sem internet e com o app fechado;
+* Créditos benéficos: o filho cumpre uma missão, pede o crédito e o responsável aprova ou recusa;
+* Relatório de uso do dia e dos últimos 7 dias;
+* PIN que protege o painel do responsável no celular do filho;
+* Aviso ao responsável quando o filho tenta burlar o controle (retira permissão, desativa a proteção ou desinstala);
+* Atualização dentro do próprio aplicativo.
 
-**Desejáveis (próximas etapas, fora do escopo da demo)**
+**Próximas etapas:**
 
-* Painel remoto de verdade, acessado de outro dispositivo do responsável, sincronizado pela nuvem;
-* Bloqueio automático por faixa etária/classificação indicativa (alinhado à Lei Felca);
-* Notificação ao responsável quando o limite é atingido ou há tentativa de burlar o bloqueio;
-* Agenda de horários permitidos (ex.: sem jogos em horário escolar).
+* Versão para iPhone;
+* Sugestão de limites por faixa etária e classificação indicativa;
+* Relatórios mais detalhados e comparação entre semanas.
 
 ## 8. Uso de inteligência artificial e automação
 
-* IA pode ajudar a sugerir limites de tempo de referência por faixa etária, sempre citando a fonte da recomendação — nunca substituindo orientação médica/pedagógica;
-* Automação gera o relatório semanal de uso a partir dos dados registrados no dispositivo;
+* O aplicativo **não usa IA** em seu funcionamento: as regras são definidas pelo responsável e aplicadas de forma determinística;
+* Automação: o aplicativo é compilado e publicado por um fluxo do GitHub Actions, e as regras de segurança do banco têm testes automáticos.
 
-> **Regra de segurança obrigatória:** o app nunca deve fazer diagnóstico de vício em jogos, TDAH ou qualquer outra condição de saúde da criança — mostra só dados objetivos de tempo de uso, deixando a interpretação para a família e, se for o caso, para profissionais de saúde.
+> **Regra de segurança:** o app nunca faz diagnóstico de vício em jogos, TDAH ou qualquer condição de saúde da criança. Mostra apenas dados objetivos de tempo de uso, e a interpretação fica com a família e, se for o caso, com profissionais de saúde.
 
 ## 9. Informações utilizadas pela solução
 
-* **Fornecidas pelo responsável:** lista de jogos/apps a monitorar, limites de tempo escolhidos, PIN de acesso ao painel.
-* **Geradas pela solução:** tempo de uso por jogo/dia (dado pessoal da criança/adolescente).
-* **Não será coletado:** conteúdo de conversas dentro dos jogos, geolocalização, dados de pagamento, dados de saúde, ou qualquer dado de terceiros com quem a criança joga online.
+* **Fornecidas pelo responsável:** e-mail e senha da conta, regras, rotinas, missões e o PIN.
+* **Geradas pela solução:** nome do aparelho, nomes e ícones dos aplicativos instalados e minutos de uso por aplicativo por dia (dado pessoal da criança).
+* **Não são coletados:** conteúdo de conversas, localização, dados de pagamento, dados de saúde ou dados de terceiros.
 
-**Base legal:** consentimento do responsável legal, conforme **art. 14 da LGPD** (tratamento de dados de crianças e adolescentes exige consentimento específico de ao menos um dos pais/responsável). No MVP, os dados de uso ficam no próprio dispositivo/sob controle do responsável, sem envio a terceiros.
+**Base legal:** consentimento do responsável legal, conforme o **art. 14 da LGPD**. Os dados ficam no Firebase, protegidos por regras de segurança que só permitem acesso ao responsável vinculado e ao aparelho do próprio filho.
 
 ## 10. Tecnologias e ferramentas escolhidas
 
-* Flutter (multiplataforma) para computador (Windows) e celular (Android) — reaproveitando parte da base de código já iniciada no projeto anterior (persistência de estado, estrutura de telas);
-* Monitoramento do app/jogo em uso em primeiro plano, nativo por sistema operacional;
-* Protótipo interativo em HTML/CSS/JS, com dados de exemplo, para a demonstração de segunda-feira;
-* Gráficos do relatório semanal (SVG nativo, sem dependência externa).
+* **Flutter** para o aplicativo (um só código para o responsável e para o filho);
+* **Kotlin nativo** no Android para medir o uso e desenhar a tela de bloqueio;
+* **Firebase** (Authentication e Firestore) para conta, vínculo e sincronização, com regras testadas em emulador;
+* **GitHub** para o código, as versões do aplicativo (APK) e o site, com **GitHub Actions** para compilar e publicar.
 
-Justificativa: ferramentas já dominadas pelo grupo, permitem reaproveitar arquitetura já construída e são suficientes para demonstrar o conceito no prazo do projeto.
+Justificativa: ferramentas gratuitas, bem documentadas e suficientes para entregar um aplicativo real, instalável e atualizável dentro do prazo.
 
-## 11. Viabilidade e escopo inicial
+## 11. Viabilidade e escopo
 
-**Será desenvolvido (MVP para a demonstração de segunda-feira):**
+**Entregue:** aplicativo Android completo, com as funcionalidades do item 7, distribuído por Release do GitHub, mais site de apresentação e esta documentação.
 
-* Protótipo interativo com as 4 funcionalidades essenciais do item 7, com dados de exemplo (não são dados reais de nenhuma criança).
-
-**Não será desenvolvido nesta etapa:**
-
-* Sincronização remota real entre o dispositivo da criança e o do responsável (exigiria um backend próprio);
-* Bloqueio automático por classificação indicativa;
-* Detecção de burla técnica avançada (múltiplas contas, máquina virtual etc.).
+**Fora do escopo desta etapa:** versão para iPhone, publicação na Google Play (a loja restringe alguns recursos usados pelo app), bloqueio automático por classificação indicativa e detecção avançada de burla (múltiplas contas, máquina virtual etc.).
 
 ## 12. Impactos esperados
 
-**Positivos:** dá aos pais uma ferramenta única e multiplataforma, sem precisar configurar cada jogo separadamente; gera dados objetivos para conversas em família sobre uso de telas — alinhado à própria recomendação do estudo da USP ("pais devem jogar junto, conversar sobre o conteúdo e restringir a duração").
+**Positivos:** uma ferramenta única para todos os aplicativos, sem configurar cada um; dados objetivos para conversar em família sobre o uso de telas, alinhado à recomendação do estudo da USP (pais devem conversar sobre o conteúdo e combinar a duração).
 
-**Negativos e riscos:** pode gerar conflito familiar se usado de forma punitiva, sem diálogo; passa falsa sensação de segurança (não substitui acompanhamento humano); adolescentes mais velhos podem tentar contornar tecnicamente o bloqueio.
+**Negativos e riscos:** pode gerar conflito se usado de forma punitiva, sem diálogo; passa falsa sensação de segurança (não substitui o acompanhamento humano); adolescentes mais velhos podem tentar contornar o bloqueio, o que o app tenta detectar e avisar.
 
 ## 13. Aspectos éticos, de privacidade e segurança
 
-* **Ética:** o app é ferramenta de apoio à mediação parental, não de vigilância total — mostra só tempo de uso, nunca conteúdo de conversas; a criança vê de forma transparente o que está sendo monitorado.
-* **Privacidade (LGPD art. 14 + Lei 15.211/2025):** consentimento do responsável legal antes de qualquer coleta; dado tratado localmente no MVP; sem venda ou compartilhamento com terceiros.
-* **Segurança:** PIN obrigatório para acessar/alterar o painel do responsável — a criança não deve conseguir mudar os próprios limites.
+* **Ética:** o app apoia a mediação parental, não é vigilância total. Mostra só tempo de uso, nunca conteúdo, e a criança vê de forma transparente o que é monitorado (uma notificação permanente informa que o acompanhamento está ativo).
+* **Privacidade (LGPD art. 14 e Lei 15.211/2025):** consentimento do responsável antes de qualquer coleta; sem venda ou compartilhamento com terceiros.
+* **Segurança:** regras do Firestore validadas por 53 testes; PIN para o painel do responsável; atualizações verificadas por SHA-256 e aceitas só entre versões assinadas com a mesma chave.
 
 ## 14. Forma de utilização da IA durante o projeto
 
-_(diferente do item 8: aqui é como o grupo usou IA para desenvolver a proposta/protótipo)_
-
-* Pesquisa: motivo do pivot (Medida Provisória que proibiu as bets), a Lei Felca/ECA Digital, o art. 14 da LGPD e dados sobre uso problemático de videogames no Brasil (estudo USP);
-* Planejamento: redesenho do escopo e das funcionalidades essenciais para o novo tema;
-* Prototipação: telas e fluxo do protótipo interativo de demonstração;
-* Desenvolvimento: apoio na adaptação da base de código já existente do protótipo anterior;
-* Documentação: reescrita deste espaço no GitBook.
-
-Ver o Registro de Uso de IA para o log detalhado (ferramenta, prompt, resultado, correções).
+Uma ferramenta de IA generativa (Claude, da Anthropic) apoiou a pesquisa do contexto legal, o planejamento do escopo, a escrita e a revisão do código (Flutter, serviços Android e regras do Firebase), dos testes e da documentação. O conteúdo foi revisado, executado e testado pela equipe, e as decisões de projeto (funcionalidades, vínculo por QR, política de privacidade) foram tomadas pelos integrantes. O log detalhado está no [Registro de Uso de IA](registro-de-uso-de-ia.md).
 
 ## 15. Referências consultadas
 
-* BRASIL. _Lei nº 15.211, de 29 de dezembro de 2025_ — "ECA Digital"/"Lei Felca", altera o ECA para reforçar a proteção de crianças e adolescentes no ambiente digital. [planalto.gov.br](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Acesso em: 30 set. 2026.
-* BRASIL. _Lei nº 13.709/2018 (LGPD)_, art. 14 — tratamento de dados pessoais de crianças e adolescentes. [lgpd-brasil.info](https://lgpd-brasil.info/capitulo_02/artigo_14). Acesso em: 30 set. 2026.
-* AGÊNCIA GOV. _Presidente Lula assina medida provisória que proíbe as bets no Brasil_, 25 set. 2026. [agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202609/presidente-lula-assina-medida-provisoria-que-proibe-as-bets-no-brasil). Acesso em: 30 set. 2026.
+* BRASIL. _Lei nº 15.211, de 29 de dezembro de 2025_ ("ECA Digital"/"Lei Felca"). [planalto.gov.br](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm). Acesso em: 30 set. 2026.
+* BRASIL. _Lei nº 13.709/2018 (LGPD)_, art. 14. [lgpd-brasil.info](https://lgpd-brasil.info/capitulo_02/artigo_14). Acesso em: 30 set. 2026.
 * CNN BRASIL. _Lei Felca proíbe LoL e outros jogos para menores no Brasil; entenda_, 2026. [cnnbrasil.com.br](https://www.cnnbrasil.com.br/tecnologia/lei-felca-proibe-lol-e-outros-jogos-para-menores-no-brasil-entenda/). Acesso em: 30 set. 2026.
 * JORNAL DA USP. _Uso problemático de videogames entre jovens do Brasil é maior que a média de outros países_, 2026. [jornal.usp.br](https://jornal.usp.br/ciencias/uso-problematico-de-video-games-entre-jovens-do-brasil-e-maior-que-a-media-de-outros-paises/). Acesso em: 30 set. 2026.
 
-_Complementem com outras fontes usadas na pesquisa._
-
 ## 16. Divisão de funções
 
-_(mantida do projeto anterior — revisem se muda com o novo escopo)_
-
-* Christian Lorran da Silva Batista - Pesquisa
-* Rafael Felipe de Paula - Pesquisa
-* Luiz Philipe Alves dos Santos - Documentação
-* Victor Gabriel Dutra de Abreu - Documentação
-* Lucas Pires Franco - Desenvolvimento
-* Alexandre Lott de Alcântara Bizarria - Desenvolvimento
+O grupo dividiu o trabalho em pesquisa, documentação e desenvolvimento. A atribuição por pessoa não consta nesta versão pública.
 
 ## Conclusão
 
-_(a preencher ao final do projeto — síntese dos resultados alcançados)_
-
-## Próximos passos
-
-* Validar coletivamente com o grupo se topam seguir com o novo tema (controle parental de jogos);
-* Confirmar o nome final do produto (proposto: "Guardião Gamer");
-* Revisar o protótipo interativo antes da demonstração de segunda-feira;
-* Dividir responsabilidades para a próxima etapa (sincronização remota real, bloqueio por classificação indicativa);
-* Transferir para o Anexo 4 e a ficha oficial quando o grupo validar o novo tema.
+O Guardian saiu de uma proposta de bloqueador de apostas para um aplicativo Android real de controle parental universal: instalável, atualizável pelo próprio app e com regras de segurança testadas. Falta validar a experiência em mais aparelhos e famílias e abrir caminho para novas plataformas.

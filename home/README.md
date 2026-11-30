@@ -1,5 +1,5 @@
 ---
-description: Tempo de tela combinado em família
+description: Controle parental universal para Android
 icon: house
 layout:
   width: wide
@@ -25,13 +25,13 @@ layout:
 
 # Guardian
 
-**Menos briga. Mais combinado.** O Guardian transforma o tempo de tela em um acordo da família: o responsável define limites e rotinas, a criança acompanha quanto ainda pode usar e ganha tempo extra cumprindo missões combinadas.
+**Menos briga. Mais combinado.** O Guardian é um controle parental universal: o responsável define limites e rotinas para qualquer aplicativo do celular do filho, a criança acompanha quanto ainda pode usar e ganha tempo extra cumprindo missões combinadas.
 
 <a href="https://github.com/AlexandreLott/Guardiao/releases/latest/download/guardiao.apk" class="button primary" data-icon="download">Baixar o app para Android</a> <a href="https://alexandrelott.github.io/Guardiao/" class="button secondary" data-icon="globe">Site do projeto</a> <a href="https://guardian-app.gitbook.io/guardian-docs/documentation" class="button secondary" data-icon="book-open">Diário técnico</a> <a href="https://github.com/AlexandreLott/Guardiao" class="button secondary" data-icon="github">Código no GitHub</a>
 
 &#x20;
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><i class="fa-hourglass-half" style="color:$primary;">:hourglass-half:</i></h4></td><td><strong>Limites por app</strong></td><td>Tempo diário para cada aplicativo, ou bloqueio total quando fizer sentido. O aplicativo avisa quando o limite chega.</td></tr><tr><td><h4><i class="fa-moon" style="color:$primary;">:moon:</i></h4></td><td><strong>Rotinas e bloqueio geral</strong></td><td>Horários como a hora de dormir ou de estudar, com dias da semana, e bloqueio de todo o aparelho quando o responsável quiser.</td></tr><tr><td><h4><i class="fa-star" style="color:$primary;">:star:</i></h4></td><td><strong>Créditos benéficos</strong></td><td>O filho cumpre uma missão, pede o crédito e o responsável aprova ou recusa. Tempo extra vira recompensa, não briga.</td></tr><tr><td><h4><i class="fa-chart-simple" style="color:$primary;">:chart-simple:</i></h4></td><td><strong>Relatório do uso</strong></td><td>Resumo do uso do dia e da semana, por aplicativo, no painel do responsável. Um PIN protege esse painel no celular do filho.</td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><i class="fa-hourglass-half" style="color:$primary;">:hourglass-half:</i></h4></td><td><strong>Limites por app</strong></td><td>Tempo diário para qualquer aplicativo, não só jogos, ou bloqueio total quando fizer sentido. O aplicativo avisa quando o limite chega.</td></tr><tr><td><h4><i class="fa-moon" style="color:$primary;">:moon:</i></h4></td><td><strong>Rotinas e bloqueio geral</strong></td><td>Horários como a hora de dormir ou de estudar, com dias da semana, e bloqueio de todo o aparelho quando o responsável quiser.</td></tr><tr><td><h4><i class="fa-star" style="color:$primary;">:star:</i></h4></td><td><strong>Créditos benéficos</strong></td><td>O filho cumpre uma missão, pede o crédito e o responsável aprova ou recusa. Tempo extra vira recompensa, não briga.</td></tr><tr><td><h4><i class="fa-chart-simple" style="color:$primary;">:chart-simple:</i></h4></td><td><strong>Relatório do uso</strong></td><td>Resumo do uso do dia e da semana, por aplicativo, no painel do responsável. Um PIN protege esse painel no celular do filho.</td></tr></tbody></table>
 
 &#x20;
 

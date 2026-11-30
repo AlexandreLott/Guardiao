@@ -1,31 +1,34 @@
-# Guardião
+# Guardian — aplicativo
 
-Aplicativo de controle parental para jogos e aplicativos em celulares e computadores. Desenvolvido no Projeto A3 da unidade curricular Exploração Digital e Fundamentos Tecnológicos.
+Controle parental universal para Android: o responsável define limites, rotinas e bloqueios para qualquer aplicativo do celular do filho, e a criança acompanha o tempo restante e pede créditos de tempo extra.
 
 ## Visão geral
 
-O Guardião é um único aplicativo Flutter (`apps/guardiao`). No primeiro acesso, o usuário informa a função do aparelho:
+O Guardian é um único aplicativo Flutter (`apps/guardiao`). No primeiro acesso, o usuário informa a função do aparelho:
 
 | Função | Perfil | Funcionalidades |
 | --- | --- | --- |
-| **Responsável** | Pai, mãe ou responsável legal | Cria a conta, vincula os aparelhos dos filhos lendo o QR (ou digitando o código) exibido por eles, consulta os aplicativos instalados, define limites diários ou bloqueios e acompanha o tempo de uso dos últimos sete dias. |
-| **Filho** | Aparelho da criança ou do adolescente | Exibe o QR de vínculo, envia a lista de aplicativos, mede o tempo de uso e bloqueia o aplicativo quando o limite diário é atingido. |
+| **Responsável** | Pai, mãe ou responsável legal | Cria a conta, vincula os aparelhos dos filhos lendo o QR (ou digitando o código) exibido por eles, consulta os aplicativos instalados, define limites diários, rotinas e bloqueios, aprova créditos e acompanha o tempo de uso dos últimos sete dias. |
+| **Filho** | Aparelho da criança ou do adolescente | Exibe o QR de vínculo, envia a lista de aplicativos, mede o tempo de uso, bloqueia o aplicativo quando o limite é atingido, mostra o tempo restante e permite pedir créditos de tempo extra. |
 
 A função fica registrada no aparelho e pode ser alterada pelo menu da conta. A alteração encerra a sessão antes, de modo que um aparelho nunca permaneça com o login do outro perfil.
 
 ## Estrutura do repositório
 
 ```
-apps/guardiao/           aplicativo (Flutter: Android e Windows)
+apps/guardiao/           aplicativo (Flutter; Android é a plataforma oficial)
 packages/guardiao_core/  modelos, pareamento, acesso ao Firebase e tema
 firebase/                regras de segurança do Firestore e testes das regras
 docs/                    arquitetura e configuração do Firebase
 ```
 
-## Estado atual (marco 3)
+## Funcionalidades
 
-Funcionalidades implementadas e testadas:
+Implementadas e testadas (Android):
 
+- Limites por aplicativo ou bloqueio total, valendo para qualquer aplicativo instalado.
+- Rotinas com dias da semana, bloqueio geral do aparelho e créditos benéficos (missões que o responsável aprova ou recusa).
+- PIN que protege o painel do responsável no celular do filho.
 - Seleção da função do aparelho no primeiro acesso, com possibilidade de revisão posterior.
 - Conta do responsável (e-mail e senha) e autenticação anônima no aparelho do filho.
 - Vínculo por QR gerado pelo aparelho do filho (celular ou computador), com código alfanumérico de 8 caracteres como alternativa (validade de 10 minutos, uso único). Um responsável pode vincular vários aparelhos. O processo não exige domínio nem servidor próprio, pois o vínculo é intermediado pelo Firebase.
@@ -43,7 +46,7 @@ Limitações conhecidas (detalhadas em [docs/ARQUITETURA.md](../docs/ARQUITETURA
 - A desinstalação não pode ser comunicada pelo próprio aparelho: o responsável é avisado quando o administrador do dispositivo é desativado (etapa que a precede) ou, na ausência de sinal por 45 minutos. O aviso chega com atraso de cerca de 15 a 30 minutos e depende de o filho ativar a *Proteção contra desinstalação* na tela inicial do aplicativo. A Google Play restringe o uso do administrador do dispositivo.
 - A leitura do QR pela câmera está disponível apenas em Android e iOS; no Windows, o responsável informa o código.
 - A leitura por câmera e o bloqueio nativo foram verificados por simulação e, no caso do bloqueio, em um aparelho real. A validação completa em dispositivos físicos segue o roteiro de [docs/ARQUITETURA.md](../docs/ARQUITETURA.md).
-- A atualização dentro do aplicativo não está disponível no Windows.
+- O código tem uma base para Windows (bloqueio por encerramento do processo), mas essa versão não é distribuída nem foi validada; a plataforma oficial é o Android. A atualização dentro do aplicativo é exclusiva do Android.
 
 ## Instalação no Android
 
@@ -53,9 +56,9 @@ O APK é compilado pelo GitHub (workflow **Compilar APK**, em *Actions*) e publi
 
 1. No celular Android, acesse o link e baixe o arquivo `guardiao.apk`.
 2. Abra o arquivo e, se solicitado, autorize a instalação de aplicativos de fontes desconhecidas para o navegador ou gerenciador de arquivos utilizado.
-3. Abra o Guardião e selecione a função do aparelho.
+3. Abra o Guardian e selecione a função do aparelho.
 
-**Atualizações.** Após a primeira instalação, o aplicativo verifica a existência de nova versão ao ser aberto e a cada 6 horas. Ao tocar em **Atualizar**, o download é realizado dentro do aplicativo e o Android solicita a confirmação da instalação. Na primeira vez, o sistema também pede autorização para que o Guardião instale aplicativos. A atualização só é aceita entre versões assinadas com a mesma chave (veja abaixo).
+**Atualizações.** Após a primeira instalação, o aplicativo verifica a existência de nova versão ao ser aberto e a cada 6 horas. Ao tocar em **Atualizar**, o download é realizado dentro do aplicativo e o Android solicita a confirmação da instalação. Na primeira vez, o sistema também pede autorização para que o Guardian instale aplicativos. A atualização só é aceita entre versões assinadas com a mesma chave (veja abaixo).
 
 ### Publicação de nova versão (equipe)
 
