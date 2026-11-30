@@ -205,12 +205,36 @@
       </div><div class="bottom-nav"><span class="nav-item active" data-nav="0"><span class="npill"><svg class="nic" aria-hidden="true"><use href="#o-home"/></svg></span><span class="nav-label">Início</span></span><span class="nav-item" data-nav="1"><span class="npill"><svg class="nic" aria-hidden="true"><use href="#o-bar"/></svg></span><span class="nav-label">Relatório</span></span><span class="nav-item" data-nav="2"><span class="npill"><svg class="nic" aria-hidden="true"><use href="#o-star"/></svg></span><span class="nav-label">Créditos</span></span><span class="nav-item" data-nav="3"><span class="npill"><svg class="nic" aria-hidden="true"><use href="#o-lock"/></svg></span><span class="nav-label">Responsável</span></span></div></div></div><p class="rph-cap">Toque no menu do celular para trocar de tela</p></div></div>
 </div></section>
 <section class="sl c-sky"><div class="wrap">
+<style>
+  .cron { display: grid; gap: 9px; }
+  .cr, .cr-h { display: grid; grid-template-columns: minmax(230px, 1.5fr) 150px 2.6fr; gap: 16px; align-items: center; }
+  .cr { background: rgba(255,255,255,.06); border-radius: 14px; padding: 10px 16px; }
+  .cr-t b { display: block; font-size: 1.02rem; font-weight: 600; line-height: 1.25; }
+  .cr-t span { display: block; font-size: .8rem; color: #A9B4C7; font-weight: 300; margin-top: 2px; }
+  .cr-d { font-size: .88rem; color: #D5DCE9; font-variant-numeric: tabular-nums; }
+  .cr-l { position: relative; height: 26px; border-radius: 8px; background: repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 7.692%); }
+  .cr-l i { position: absolute; top: 4px; height: 18px; border-radius: 6px; background: #5B8CFF; transform: scaleX(0); transform-origin: 0 50%; transition: transform 1s var(--ease); transition-delay: calc(var(--i, 0) * 85ms + var(--k, 0) * 260ms + 320ms); }
+  .cr-l i.done { background: #12B76A; top: 8px; height: 10px; }
+  .cr-l i.open { background: repeating-linear-gradient(135deg, #5B8CFF 0 8px, #7CA3FF 8px 16px); }
+  .sl.in .cr-l i { transform: scaleX(1); }
+  .cr-h { padding: 0 16px; font-size: .82rem; color: #A9B4C7; }
+  .cr-m { display: grid; grid-template-columns: 30fr 31fr 30fr; text-align: center; font-weight: 600; color: #E7ECF5; }
+  .cr-m span { background: rgba(255,255,255,.1); border-radius: 8px; padding: 5px 0; margin: 0 2px; }
+  @media (max-width: 900px) { .cr, .cr-h { grid-template-columns: 1fr; gap: 6px; } .cr-h > span { display: none; } }
+</style>
 <p class="eyebrow" data-a>Projeto A3 · Guardian</p>
 <h2 data-a>Plano de trabalho e evolução do projeto.</h2>
-<p class="sub" data-a style="margin:-14px 0 26px">Cronograma baseado nos marcos documentados no repositório.</p>
-<div class="gantt c-sky"><span></span><span class="h" data-a>Set</span><span class="h" data-a>Out</span><span class="h" data-a>Nov</span>
-<span data-a>Pesquisa e delimitação do problema</span><span class="cell" data-a><i style="--k:0;"></i></span><span class="cell" data-a></span><span class="cell" data-a></span><span data-a>Protótipo interativo e proposta</span><span class="cell" data-a><i style="--k:0;"></i></span><span class="cell" data-a><i style="--k:1;"></i></span><span class="cell" data-a></span><span data-a>Auditoria, PWA e documentação</span><span class="cell" data-a></span><span class="cell" data-a><i style="--k:1;"></i></span><span class="cell" data-a></span><span data-a>Aplicativo Flutter e Firebase</span><span class="cell" data-a></span><span class="cell" data-a></span><span class="cell" data-a><i style="--k:2;"></i></span><span data-a>Testes reais e melhorias</span><span class="cell" data-a></span><span class="cell" data-a></span><span class="cell" data-a><i style="--k:2;--w:58%;--c:#B5E61D"></i></span></div>
-<div class="legend" data-a><span class="c-sky">marco documentado</span><span class="c-lime">validação pendente</span></div>
+<p class="sub" data-a style="margin:-14px 0 18px">Cronograma de desenvolvimento, versão 2.0, atualizado em 14/11/2026.</p>
+<div class="cron">
+<div class="cr-h" data-a><span>Atividade e responsáveis</span><span>Início e término</span><div class="cr-m"><span>Setembro</span><span>Outubro</span><span>Novembro</span></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Revisão da proposta e pesquisa</b><span>Alexandre Lott, Rafael Felipe de Paula, Christian Lorran</span></div><div class="cr-d">24/09 a 06/10</div><div class="cr-l"><i class="" style="left:25.27%;width:14.29%;--k:0"></i><i class="done" style="left:38.46%;width:6.59%;--k:1"></i></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Requisitos e LGPD infantil</b><span>Alexandre Lott, Lucas Pires</span></div><div class="cr-d">06/10 a 13/10</div><div class="cr-l"><i class="" style="left:38.46%;width:8.79%;--k:0"></i></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Prototipação e interface no-code</b><span>Lucas Pires</span></div><div class="cr-d">22/09, em andamento</div><div class="cr-l"><i class="open" style="left:23.08%;width:59.34%;--k:0"></i></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Integração de IA e automação</b><span>Alexandre Lott, Lucas</span></div><div class="cr-d">10/11 a 14/11</div><div class="cr-l"><i class="" style="left:76.92%;width:5.49%;--k:0"></i></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Testes e documentação no GitBook</b><span>Alexandre Lott, Luiz</span></div><div class="cr-d">24/09 a 15/11</div><div class="cr-l"><i class="" style="left:25.27%;width:58.24%;--k:0"></i></div></div>
+<div class="cr" data-a><div class="cr-t"><b>Ensaio e preparação para a banca final</b><span>Todo o grupo</span></div><div class="cr-d">16/11 a 23/11</div><div class="cr-l"><i class="" style="left:83.52%;width:8.79%;--k:0"></i></div></div>
+</div>
+<div class="legend" data-a><span style="--c:#5B8CFF">previsto</span><span style="--c:#12B76A">realizado</span></div>
 </div></section>
 <section class="sl c-orange"><div class="wrap">
 <p class="eyebrow" data-a>Projeto A3 · Guardian</p>
