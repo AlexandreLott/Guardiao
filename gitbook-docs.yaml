@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Guardião Gamer Docs
+  title: Guardian Docs
   structure:
     - type: section
       key: section-1
