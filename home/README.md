@@ -1,5 +1,5 @@
 ---
-description: Welcome to your team’s developer platform
+description: Tempo de tela combinado em família
 icon: house
 layout:
   width: wide
@@ -23,256 +23,106 @@ layout:
     visible: false
 ---
 
-# Developer Platform
+# Guardian
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
+**Menos briga. Mais combinado.** O Guardian transforma o tempo de tela em um acordo da família: o responsável define limites e rotinas, a criança acompanha quanto ainda pode usar e ganha tempo extra cumprindo missões combinadas.
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I get started?" data-icon="rocket-launch">Get started</button><button type="button" class="button secondary" data-action="ask" data-query="How do I authenticate with the developer platform?" data-icon="key">Authenticate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I integrate with my stack?" data-icon="code">Integrate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I contribute?" data-icon="code-pull-request">Contribute</button>
+<a href="https://github.com/AlexandreLott/Guardiao/releases/latest/download/guardiao.apk" class="button primary" data-icon="download">Baixar o app para Android</a> <a href="https://alexandrelott.github.io/Guardiao/" class="button secondary" data-icon="globe">Site do projeto</a> <a href="https://guardian-app.gitbook.io/guardian-docs/documentation" class="button secondary" data-icon="book-open">Diário técnico</a> <a href="https://github.com/AlexandreLott/Guardiao" class="button secondary" data-icon="github">Código no GitHub</a>
+
+&#x20;
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><i class="fa-hourglass-half" style="color:$primary;">:hourglass-half:</i></h4></td><td><strong>Limites por app</strong></td><td>Tempo diário para cada aplicativo, ou bloqueio total quando fizer sentido. O aplicativo avisa quando o limite chega.</td></tr><tr><td><h4><i class="fa-moon" style="color:$primary;">:moon:</i></h4></td><td><strong>Rotinas e bloqueio geral</strong></td><td>Horários como a hora de dormir ou de estudar, com dias da semana, e bloqueio de todo o aparelho quando o responsável quiser.</td></tr><tr><td><h4><i class="fa-star" style="color:$primary;">:star:</i></h4></td><td><strong>Créditos benéficos</strong></td><td>O filho cumpre uma missão, pede o crédito e o responsável aprova ou recusa. Tempo extra vira recompensa, não briga.</td></tr><tr><td><h4><i class="fa-chart-simple" style="color:$primary;">:chart-simple:</i></h4></td><td><strong>Relatório do uso</strong></td><td>Resumo do uso do dia e da semana, por aplicativo, no painel do responsável. Um PIN protege esse painel no celular do filho.</td></tr></tbody></table>
 
 &#x20;
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th><th data-hidden data-card-cover data-type="files"></th></tr></thead><tbody><tr><td><h4><i class="fa-leaf" style="color:$primary;">:leaf:</i></h4></td><td><strong>No code</strong></td><td>Get started with the developer platform in 5 minutes.</td><td><a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/yE16Xb3IemPxJWydtPOj/">Documentation</a></td><td><a href=".gitbook/assets/no-code.jpg">no-code.jpg</a></td></tr><tr><td><h4><i class="fa-server" style="color:$primary;">:server:</i></h4></td><td><strong>Hosted</strong></td><td>Learn more about hosting the developer platform.</td><td><a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/yE16Xb3IemPxJWydtPOj/">Documentation</a></td><td><a href=".gitbook/assets/hosted.jpg">hosted.jpg</a></td></tr><tr><td><h4><i class="fa-terminal" style="color:$primary;">:terminal:</i></h4></td><td><strong>API reference</strong></td><td>Browse, test, and implement APIs.</td><td><a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/M9ty6FYa3j98VSBHF9LN/">API Reference</a></td><td><a href=".gitbook/assets/api-reference.jpg">api-reference.jpg</a></td></tr></tbody></table>
+## O app por dentro
 
-&#x20;
+{% columns %}
+{% column width="33.33%" %}
+<figure><img src="https://alexandrelott.github.io/Guardiao/media/feat-inicio.jpg" alt="Tela inicial do filho, com o tempo restante do dia"><figcaption><p>O filho vê o tempo que ainda pode usar</p></figcaption></figure>
+{% endcolumn %}
+
+{% column width="33.33%" %}
+<figure><img src="https://alexandrelott.github.io/Guardiao/media/feat-limite.jpg" alt="Limite de tempo de um aplicativo"><figcaption><p>O responsável define o limite de cada app</p></figcaption></figure>
+{% endcolumn %}
+
+{% column width="33.33%" %}
+<figure><img src="https://alexandrelott.github.io/Guardiao/media/feat-creditos.jpg" alt="Créditos e missões"><figcaption><p>Missões cumpridas viram tempo extra</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
 
 &#x20;
 
 {% columns %}
 {% column width="50%" %}
-## Get started in minutes
+## Como funciona
 
-Make your first API call in under 5 minutes.
+É um único aplicativo. Na primeira abertura, cada celular escolhe se é do responsável ou do filho.
 
-This quickstart walks through the basic setup: create an account, generate an API key, and send a test request. The examples use the same request in several languages, so you can start with the one that matches your stack.
-
-{% hint style="info" icon="sparkle" %}
-**Customize your first request**
-
-Explain what you're building and let AI tweak your quickstart.
-
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">What are you building?</button>
-{% endhint %}
-
-{% hint style="warning" icon="life-ring" %}
-**Need some help?**
-
-Troubleshoot common issues or ask for help.
-
-<details>
-
-<summary>I get a 401 Unauthorized error</summary>
-
-Check that your API key is present and valid.
-
-Make sure you replaced `YOUR_API_KEY` in the example.
-
-Confirm the `Authorization` header uses `Bearer YOUR_API_KEY`.
-
-</details>
-
-<details>
-
-<summary>I get a 400 Bad Request error</summary>
-
-Check your request body first.
-
-Make sure the JSON is valid and the `message` field is included.
-
-Also confirm you send `Content-Type: application/json`.
-
-</details>
-
-<details>
-
-<summary>The request succeeds, but the result is not what I expect</summary>
-
-Start with the sample payload before testing custom input.
-
-Check the response `status` field to confirm whether the request was only queued.
-
-If you change the payload shape, verify the endpoint accepts those fields.
-
-</details>
-
-<details>
-
-<summary>My local example does not run</summary>
-
-Check that your runtime and dependencies are installed.
-
-For JavaScript, install the SDK before running the example.
-
-For Python, make sure `requests` is available in your environment.
-
-</details>
-
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Explain what's happening...</button>
-{% endhint %}
-
-With your first request done, use the guides for deeper setup and the API reference for endpoints and parameters.
-
-<a href="https://app.gitbook.com/s/yE16Xb3IemPxJWydtPOj/getting-started" class="button primary" data-icon="rocket-launch">Get started</a> <a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/M9ty6FYa3j98VSBHF9LN/" class="button secondary" data-icon="terminal">API reference</a>
-
-&#x20;
-
-&#x20;
-{% endcolumn %}
-
-{% column width="50%" %}
 {% stepper %}
 {% step %}
-#### Create your API key
+#### Responsável cria a conta
 
-Set up your account, then generate an API key for local testing and your first integration.
-
-<a href="http://app.gitbook.com/join" class="button primary">Sign up</a><a href="http://app.gitbook.com/join" class="button secondary">Log in</a>
+Entra com e-mail e senha e escolhe vincular o aparelho do filho.
 {% endstep %}
 
 {% step %}
-#### Make your first request
+#### Filho instala e aceita as permissões
 
-Pick a language below, replace `YOUR_API_KEY`, and run.
-
-{% tabs %}
-{% tab title="JavaScript" %}
-{% code overflow="wrap" %}
-```javascript
-// Import the SDK
-import ExampleAPI from "example-api";
-
-// Initialize the client
-const client = new ExampleAPI({ apiKey: "YOUR_API_KEY" });
-
-// Send your first message
-const response = await client.messages.send({
-  message: "Hello, world!"
-});
-```
-{% endcode %}
-{% endtab %}
-
-{% tab title="Python" %}
-{% code overflow="wrap" %}
-```python
-import requests
-
-response = requests.post(
-    "https://api.example.com/messages",
-    headers={
-        "Authorization": "Bearer YOUR_API_KEY",
-        "Content-Type": "application/json",
-    },
-    json={
-        "message": "Hello, world!"
-    },
-)
-
-print(response.json())
-```
-{% endcode %}
-{% endtab %}
-
-{% tab title="cURL" %}
-{% code overflow="wrap" %}
-```bash
-curl -X POST https://api.example.com/messages \
-  -H "Authorization: Bearer YOUR_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "message": "Hello, world!"
-  }'
-```
-{% endcode %}
-{% endtab %}
-
-{% tab title="Go" %}
-{% code overflow="wrap" expandable="true" %}
-```go
-package main
-
-import (
-    "bytes"
-    "fmt"
-    "io"
-    "net/http"
-)
-
-func main() {
-    body := []byte(`{"message":"Hello, world!"}`)
-
-    req, err := http.NewRequest("POST", "https://api.example.com/messages", bytes.NewBuffer(body))
-    if err != nil {
-        panic(err)
-    }
-
-    req.Header.Set("Authorization", "Bearer YOUR_API_KEY")
-    req.Header.Set("Content-Type", "application/json")
-
-    resp, err := http.DefaultClient.Do(req)
-    if err != nil {
-        panic(err)
-    }
-    defer resp.Body.Close()
-
-    responseBody, err := io.ReadAll(resp.Body)
-    if err != nil {
-        panic(err)
-    }
-
-    fmt.Println(string(responseBody))
-}
-```
-{% endcode %}
-{% endtab %}
-{% endtabs %}
+O aplicativo mostra um código de vínculo. O responsável o lê e confirma.
 {% endstep %}
 
 {% step %}
-#### Parse the response
+#### Responsável define as regras
 
-If the request succeeds, you should get a response like this:
+Limites por aplicativo, rotinas, bloqueio geral e missões de crédito.
+{% endstep %}
 
-{% code title="response.json" overflow="wrap" %}
-```json
-{
-  "id": "msg_1234567890",
-  "message": "Hello, world!",
-  "status": "queued",
-  "createdAt": "2026-01-01T12:00:00Z"
-}
-```
-{% endcode %}
+{% step %}
+#### Filho acompanha o tempo
+
+Vê o que ainda pode usar, pede créditos e recebe o aviso quando o limite chega.
 {% endstep %}
 {% endstepper %}
 {% endcolumn %}
-{% endcolumns %}
 
-&#x20;
-
-&#x20;
-
-{% columns %}
 {% column width="50%" %}
-<figure><img src="https://gitbookio.github.io/onboarding-template-images/placeholder.png" alt=""><figcaption></figcaption></figure>
-{% endcolumn %}
+## Por dentro da tecnologia
 
-{% column width="50%" valign="middle" %}
-## Learn more about the developer platform
+* **Flutter**: um só código para o app do responsável e o do filho.
+* **Firebase**: login do responsável e banco de dados Firestore, protegido por regras de segurança que testamos automaticamente.
+* **Kotlin nativo**: mede o tempo de uso e desenha a tela de bloqueio no Android.
+* **GitHub**: o código-fonte, as versões do aplicativo (APK) e este site ficam no mesmo repositório.
+* **Atualizações pelo app**: quando sai uma versão nova, o próprio aplicativo avisa e instala.
 
-Read guides, watch tutorials, and learn more about working with the developer platform and integrating it with your own stack.
+{% hint style="info" icon="book-open" %}
+**Quer os detalhes?**
 
-<a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/rBHPLaxmpwZv1eMYtJSj/" class="button primary" data-icon="book-open">Guides</a> <a href="https://app.gitbook.com/o/DaDQkGCM7r2TghFSBFLQ/s/yE16Xb3IemPxJWydtPOj/" class="button secondary" data-icon="book">Documentation</a>
+O diário técnico reúne a proposta, a implementação dos aplicativos, o registro de uso de IA e a auditoria do projeto.
+
+<a href="https://guardian-app.gitbook.io/guardian-docs/documentation" class="button primary" data-icon="book-open">Abrir o diário técnico</a>
+{% endhint %}
 {% endcolumn %}
 {% endcolumns %}
 
 &#x20;
 
+## Sobre o projeto
+
+O Guardian é o **Projeto A3** da UC Exploração Digital e Fundamentos Tecnológicos, feito por um grupo de estudantes. A ideia é trocar a imposição por um combinado: o responsável define as regras, o filho enxerga o que vale para ele e tem como ganhar tempo extra.
+
+O aplicativo está em fase de testes e é distribuído fora da Play Store.
+
+{% hint style="warning" icon="robot" %}
+**Transparência sobre o uso de IA**
+
+Parte do código e da documentação foi produzida com apoio de ferramentas de IA. Cada uso está registrado na página **Registro de Uso de IA** do diário técnico.
+{% endhint %}
+
 &#x20;
 
-<h2 align="center">Join a community of over 3,000 developers</h2>
+<h2 align="center">Conheça, teste e acompanhe</h2>
 
-<p align="center">Join our Discord community or create your first PR in just a few steps.</p>
+<p align="center">Baixe o aplicativo, veja o vídeo de apresentação ou acompanhe o desenvolvimento no GitHub.</p>
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-discord">:discord:</i></h4></td><td><strong>Discord community</strong></td><td>Join our Discord community to post questions, get help, and share resources with over 3,000 like-minded developers.</td><td><a href="https://www.gitbook.com/" class="button secondary">Join Discord</a></td><td></td><td><a href="https://www.gitbook.com/">https://www.gitbook.com/</a></td></tr><tr><td><h4><i class="fa-github">:github:</i></h4></td><td><strong>GitHub</strong></td><td>Our product is 100% open source and built by developers just like you. Head to our GitHub repository to learn how to submit your first PR.</td><td><a href="https://github.com/GitbookIO/gitbook-templates" class="button secondary">Submit a PR</a></td><td></td><td><a href="https://www.gitbook.com/">https://www.gitbook.com/</a></td></tr></tbody></table>
-
-&#x20;
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th></th></tr></thead><tbody><tr><td><h4><i class="fa-mobile-screen">:mobile-screen:</i></h4></td><td><strong>Site do projeto</strong></td><td>Vídeo de apresentação, slides, pitch e o link de download do aplicativo para Android.</td><td><a href="https://alexandrelott.github.io/Guardiao/" class="button secondary">Abrir o site</a></td></tr><tr><td><h4><i class="fa-github">:github:</i></h4></td><td><strong>GitHub</strong></td><td>Código-fonte, versões do aplicativo e histórico de todas as mudanças do projeto.</td><td><a href="https://github.com/AlexandreLott/Guardiao" class="button secondary">Ver o repositório</a></td></tr></tbody></table>
