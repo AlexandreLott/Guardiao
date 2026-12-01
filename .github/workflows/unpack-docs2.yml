@@ -1,0 +1,27 @@
+# Temporario: aplica o pacote docs-update2.zip e some em seguida.
+name: unpack-docs2
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-docs2.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Aplicar pacote
+        run: |
+          set -euo pipefail
+          test -f docs-update2.zip
+          unzip -q -o docs-update2.zip
+          rm docs-update2.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -q --cached .github/workflows/unpack-docs2.yml || true
+          git add -A -- . ':!.github/workflows/unpack-docs2.yml'
+          git commit -m "Plano de trabalho e participacao dos integrantes" || echo "nada a commitar"
+          git push
