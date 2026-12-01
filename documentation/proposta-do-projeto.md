@@ -12,7 +12,7 @@ Versão pública, atualizada em 30/11/2026. A proposta nasceu como um bloqueador
 
 ## 2. Equipe
 
-Projeto A3 da unidade curricular Exploração Digital e Fundamentos Tecnológicos, desenvolvido por um grupo de estudantes. Os nomes e dados pessoais dos integrantes não constam nesta versão pública, porque o repositório e este site são abertos.
+Projeto A3 da unidade curricular Exploração Digital e Fundamentos Tecnológicos, desenvolvido por seis estudantes: Alexandre Lott de Alcântara Bizarria, Christian Lorran da Silva Batista, Lucas Pires Franco, Luiz Philipe Alves dos Santos, Rafael Felipe de Paula e Victor Gabriel Dutra de Abreu.
 
 ## 3. Problema ou oportunidade identificada
 
@@ -121,7 +121,7 @@ Uma ferramenta de IA generativa (Claude, da Anthropic) apoiou a pesquisa do cont
 
 ## 16. Divisão de funções
 
-O grupo dividiu o trabalho em pesquisa, documentação e desenvolvimento. A atribuição por pessoa não consta nesta versão pública.
+O grupo dividiu o trabalho em pesquisa, requisitos e privacidade, interface, testes e documentação. As atividades e os responsáveis de cada uma estão em [Plano de trabalho e participação](plano-de-trabalho.md).
 
 ## Conclusão
 

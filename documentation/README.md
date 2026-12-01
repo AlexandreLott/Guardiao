@@ -14,6 +14,7 @@ Este espaço é o diário técnico do projeto: documenta a proposta, as decisõe
 * [Proposta do Projeto](proposta-do-projeto.md): os 16 itens da proposta (problema, público, funcionalidades, ética etc.)
 * [Instalar o Guardian](instalar-o-guardian.md): como baixar o aplicativo e vincular os dois celulares
 * [Como o aplicativo funciona](implementacao-do-app.md): vínculo, medição, bloqueio, créditos, o que está pronto e os limites conhecidos
+* [Plano de trabalho e participação](plano-de-trabalho.md): cronograma do projeto e o que cada integrante assumiu
 * [Registro de Uso de IA](registro-de-uso-de-ia.md): log de ferramentas, finalidades e resultados
 
 ## Em uma frase
